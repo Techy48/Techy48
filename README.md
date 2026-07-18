@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hamid Iqbal
 
-<!--
-**Techy48/Techy48** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> Cyber Security Engineer | SOC | DFIR | AI Security
 
-Here are some ideas to get you started:
+This starter package includes the structure for a premium GitHub profile.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Hero
+Replace `assets/hero-banner.svg` with a custom animated banner.
+
+## Terminal
+```text
+hamid@security:~$ whoami
+Hamid Iqbal
+Cyber Security Engineer
+SOC | DFIR | Threat Hunting
+```
+
+## Connect
+- LinkedIn: https://www.linkedin.com/in/hamidiqbal-cyber/
+- Email: hamidiqbal.cyber@gmail.com
